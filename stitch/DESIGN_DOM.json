@@ -1,0 +1,149 @@
+{
+  "generatedAt": "2026-07-13T06:44:54.171Z",
+  "screenCount": 1,
+  "screens": {
+    "c71a2ed8fbf740bb8e644dcdce3f05bd": {
+      "screenId": "c71a2ed8fbf740bb8e644dcdce3f05bd",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "w-full",
+            "max-w-[600px]",
+            "flex",
+            "flex-col",
+            "gap-component-gap"
+          ],
+          "childCount": 18
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "refresh-btn",
+          "classes": [
+            "h-[36px]",
+            "bg-[#3B82F6]",
+            "hover:bg-blue-600",
+            "text-white",
+            "font-body-sm",
+            "text-body-sm",
+            "px-4",
+            "rounded",
+            "flex",
+            "items-center",
+            "gap-unit",
+            "transition-colors"
+          ],
+          "icon": "refresh",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "checkbox",
+          "label": "status-toggle",
+          "placeholder": "",
+          "name": "status-toggle",
+          "classes": [
+            "sr-only",
+            "peer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "terminal",
+        "swap_vert",
+        "database",
+        "refresh",
+        "check_circle",
+        "error"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-primary-fixed-variant": "#004395",
+        "primary-fixed": "#d8e2ff",
+        "primary": "#adc6ff",
+        "on-secondary-fixed": "#0b1c30",
+        "on-primary-fixed": "#001a42",
+        "surface-tint": "#adc6ff",
+        "surface-dim": "#0b1326",
+        "secondary": "#b7c8e1",
+        "on-tertiary": "#502400",
+        "on-error-container": "#ffdad6",
+        "on-secondary-fixed-variant": "#38485d",
+        "on-background": "#dae2fd",
+        "surface-variant": "#2d3449",
+        "tertiary": "#ffb786",
+        "surface-container-low": "#131b2e",
+        "outline": "#8c909f",
+        "tertiary-container": "#df7412",
+        "inverse-primary": "#005ac2",
+        "inverse-on-surface": "#283044",
+        "on-primary-container": "#00285d",
+        "on-tertiary-fixed-variant": "#723600",
+        "on-secondary-container": "#a9bad3",
+        "tertiary-fixed-dim": "#ffb786",
+        "on-tertiary-fixed": "#311400",
+        "error-container": "#93000a",
+        "primary-fixed-dim": "#adc6ff",
+        "on-tertiary-container": "#461f00",
+        "surface-container-lowest": "#060e20",
+        "error": "#ffb4ab",
+        "surface": "#0b1326",
+        "on-primary": "#002e6a",
+        "tertiary-fixed": "#ffdcc6",
+        "primary-container": "#4d8eff",
+        "background": "#0b1326",
+        "surface-container-high": "#222a3d",
+        "surface-bright": "#31394d",
+        "on-error": "#690005",
+        "outline-variant": "#424754",
+        "inverse-surface": "#dae2fd",
+        "on-surface": "#dae2fd",
+        "secondary-fixed-dim": "#b7c8e1",
+        "surface-container-highest": "#2d3449",
+        "secondary-fixed": "#d3e4fe",
+        "secondary-container": "#3a4a5f",
+        "on-secondary": "#213145",
+        "on-surface-variant": "#c2c6d6",
+        "surface-container": "#171f33"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "refresh-btn",
+          "icon": "refresh",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "status-toggle",
+          "type": "checkbox",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [],
+      "title": "Status Utility - Shadow Pulse Panel"
+    }
+  }
+}

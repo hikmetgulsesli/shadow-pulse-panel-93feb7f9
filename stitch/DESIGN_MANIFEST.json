@@ -1,0 +1,13 @@
+[
+  {
+    "screenId": "c71a2ed8fbf740bb8e644dcdce3f05bd",
+    "title": "Status Utility - Shadow Pulse Panel",
+    "htmlFile": "c71a2ed8fbf740bb8e644dcdce3f05bd.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2E0MzRjZTE4ZWI3MTQ0ODdhMDkzYjgzYjAxNGE1MzY2EgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxMTI5MTY0MTkyNjk0MjE4OTc2Mg&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/shadow-pulse-panel-93feb7f9/stitch/c71a2ed8fbf740bb8e644dcdce3f05bd.html",
+    "surfaceIds": [
+      "SURF_STATUS_UTILITY"
+    ]
+  }
+]

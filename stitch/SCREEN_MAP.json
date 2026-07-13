@@ -1,0 +1,11 @@
+[
+  {
+    "screenId": "c71a2ed8fbf740bb8e644dcdce3f05bd",
+    "name": "Status Utility - Shadow Pulse Panel",
+    "type": "app-screen",
+    "description": "Status Utility - Shadow Pulse Panel screen",
+    "surfaceIds": [
+      "SURF_STATUS_UTILITY"
+    ]
+  }
+]
