@@ -65,17 +65,16 @@ export function attachStoreToBridge(api: ShadowPulseStoreApi): void {
   }
   const current = win.app;
   if (current) {
-    (current as ShadowPulseTestBridge & {
+    const bridge = current as {
+      state: ShadowPulseAppState;
+      actions: ShadowPulseAppActions;
       hydrate?: (next: ShadowPulseStoreApi) => void;
-    }).hydrate = (next: ShadowPulseStoreApi) => {
-      win.app = {
-        state: next.state,
-        actions: next.actions,
-      };
     };
-    win.app = {
-      state: api.state,
-      actions: api.actions,
+    bridge.state = api.state;
+    bridge.actions = api.actions;
+    bridge.hydrate = (next: ShadowPulseStoreApi) => {
+      bridge.state = next.state;
+      bridge.actions = next.actions;
     };
   }
 }

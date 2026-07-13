@@ -53,25 +53,29 @@ function safeParse(raw: string | null): ShadowPulsePersistedState | null {
     ) {
       return null;
     }
-    const items: ShadowPulseItem[] = parsed.items.map((entry) => {
-      const item = entry as Partial<ShadowPulseItem>;
-      if (
-        typeof item.id !== "string" ||
-        typeof item.kind !== "string" ||
-        typeof item.label !== "string" ||
-        typeof item.checked !== "boolean" ||
-        typeof item.createdAt !== "number"
-      ) {
-        throw new Error("invalid item shape");
-      }
-      return {
-        id: item.id,
-        kind: item.kind as ShadowPulseItem["kind"],
-        label: item.label,
-        checked: item.checked,
-        createdAt: item.createdAt,
-      };
-    });
+    const items: ShadowPulseItem[] = parsed.items
+      .filter(
+        (entry): entry is Partial<ShadowPulseItem> =>
+          entry !== null && typeof entry === "object",
+      )
+      .map((item) => {
+        if (
+          typeof item.id !== "string" ||
+          typeof item.kind !== "string" ||
+          typeof item.label !== "string" ||
+          typeof item.checked !== "boolean" ||
+          typeof item.createdAt !== "number"
+        ) {
+          throw new Error("invalid item shape");
+        }
+        return {
+          id: item.id,
+          kind: item.kind as ShadowPulseItem["kind"],
+          label: item.label,
+          checked: item.checked,
+          createdAt: item.createdAt,
+        };
+      });
     return {
       preferences: {
         activeSurface: prefs.activeSurface as ShadowPulsePreferences["activeSurface"],

@@ -151,28 +151,32 @@ export function ShadowPulseStoreProvider({
     setInternal((prev) => ({ ...prev, lastError: null }));
   }, []);
 
-  const api = useMemo<ShadowPulseStoreApi>(() => {
-    const actions: ShadowPulseAppActions = {
+  const actions = useMemo<ShadowPulseAppActions>(
+    () => ({
       setActiveSurface,
       setActivePanel,
       selectItem,
       toggleItemChecked,
       refresh,
       clearError,
-    };
-    return {
+    }),
+    [
+      setActiveSurface,
+      setActivePanel,
+      selectItem,
+      toggleItemChecked,
+      refresh,
+      clearError,
+    ],
+  );
+
+  const api = useMemo<ShadowPulseStoreApi>(
+    () => ({
       state: computeState(internal),
       actions,
-    };
-  }, [
-    internal,
-    setActiveSurface,
-    setActivePanel,
-    selectItem,
-    toggleItemChecked,
-    refresh,
-    clearError,
-  ]);
+    }),
+    [internal, actions],
+  );
 
   return (
     <ShadowPulseStoreContext.Provider value={api}>
