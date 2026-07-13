@@ -1,0 +1,19 @@
+[
+  {
+    "screenId": "c71a2ed8fbf740bb8e644dcdce3f05bd",
+    "title": "Status Utility - Shadow Pulse Panel",
+    "componentName": "StatusUtilityShadowPulsePanel",
+    "file": "src/screens/StatusUtilityShadowPulsePanel.tsx",
+    "buttons": 1,
+    "inputs": 1,
+    "links": 0,
+    "actions": [
+      {
+        "id": "refresh-1",
+        "kind": "button",
+        "label": "Refresh",
+        "index": 0
+      }
+    ]
+  }
+]
